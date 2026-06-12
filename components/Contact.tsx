@@ -50,7 +50,7 @@ export default function Contact() {
           <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
             {[
               { icon: <Mail size={16} />, label: "jansarikajal17091995@gmail.com", href: "mailto:jansarikajal17091995@gmail.com" },
-              { icon: <Phone size={16} />, label: "+91 9687209116", href: "tel:+919687209116" },
+              // { icon: <Phone size={16} />, label: "+91 9687209116", href: "tel:+919687209116" },
             ].map((c) => (
               <a key={c.label} href={c.href}
                 style={{
