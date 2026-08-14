@@ -103,7 +103,7 @@ export default function Hero() {
           <a href="https://calendly.com/jansarikajal17091995/30min" target="_blank" rel="noopener noreferrer" className="btn-primary">
             Book a Call <ArrowRight size={16} />
           </a>
-          <a href="https://drive.google.com/file/d/1-Jj5jzjjE2kk63eig0A77Tz9wx0PnVA7/view" target="_blank" rel="noopener noreferrer" className="btn-outline">
+          <a href="https://drive.google.com/file/d/1xZQxEDTnqJJChMdZMRw21uoSCjCMPMAe/view" target="_blank" rel="noopener noreferrer" className="btn-outline">
             Download CV <Download size={14} />
           </a>
         </motion.div>

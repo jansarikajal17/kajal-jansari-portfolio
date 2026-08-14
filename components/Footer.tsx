@@ -42,7 +42,7 @@ export default function Footer() {
               <a href="mailto:jansarikajal17091995@gmail.com" className="btn-primary">
                 Get in Touch <Mail size={14} />
               </a>
-              <a href="https://drive.google.com/file/d/1-Jj5jzjjE2kk63eig0A77Tz9wx0PnVA7/view" target="_blank" rel="noopener noreferrer" className="btn-outline">
+              <a href="https://drive.google.com/file/d/1xZQxEDTnqJJChMdZMRw21uoSCjCMPMAe/view" target="_blank" rel="noopener noreferrer" className="btn-outline">
                 Download CV <ArrowUpRight size={14} />
               </a>
             </div>
